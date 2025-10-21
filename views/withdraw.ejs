@@ -1,0 +1,33 @@
+<%- include("partials/header") %>
+
+<div class="container py-5 withdraw-page">
+  <h2>Withdraw Money</h2>
+
+  <!-- ✅ Flash Messages -->
+
+  <% if (typeof error_msg !== "undefined" && error_msg) { %>
+    <div class="alert alert-danger alert-dismissible fade show mx-auto" style="max-width: 500px;" role="alert">
+      <%= error_msg %>
+      <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+  <% } %>
+
+  <% if (typeof success_msg !== "undefined" && success_msg) { %>
+    <div class="alert alert-success alert-dismissible fade show mx-auto" style="max-width: 500px;" role="alert">
+      <%= success_msg %>
+      <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+  <% } %>
+  
+
+  <!-- ✅ Withdraw Form -->
+  <form action="/withdraw" method="POST" class="mx-auto" style="max-width: 500px;">
+    <div class="mb-3">
+      <label for="amount" class="form-label">Amount (₹)</label>
+      <input type="number" name="amount" id="amount" class="form-control" placeholder="Enter amount to withdraw" required min="1">
+    </div>
+    <button type="submit" class="btn btn-warning w-100">Withdraw</button>
+  </form>
+</div>
+
+<%- include("partials/footer") %>

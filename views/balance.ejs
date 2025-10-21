@@ -1,0 +1,29 @@
+<%- include("partials/header") %>
+
+<div class="container py-5" style="max-width:480px;">
+  <h2 class="text-center mb-4">Your Balance</h2>
+
+  <% if (error_msg) { %>
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+      <%= error_msg %>
+      <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+  <% } %>
+  <% if (success_msg) { %>
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+      <%= success_msg %>
+      <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+  <% } %>
+
+  <div class="p-4 rounded-3 shadow-sm" style="background:#fff8e1;">
+    <p class="mb-1 text-muted">Available Balance</p>
+    <h3 class="m-0">₹ <%= Number(balance).toFixed(2) %></h3>
+  </div>
+
+  <div class="mt-3 text-center">
+    <a href="/history" class="btn btn-outline-secondary btn-sm">View Recent Transactions</a>
+  </div>
+</div>
+
+<%- include("partials/footer") %>

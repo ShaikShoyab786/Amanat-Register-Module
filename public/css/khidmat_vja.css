@@ -1,0 +1,118 @@
+/* Main section */
+.khidmat-vja-section {
+  background-color: #fffdf5;
+  padding: 60px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.khidmat-logo {
+  display: block;
+  max-width: 180px;
+  margin: 0 auto 20px;
+}
+
+.khidmat-title {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #333;
+  font-weight: bold;
+}
+
+.khidmat-description {
+  font-size: 16px;
+  max-width: 700px;
+  margin: 0 auto 20px;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* Highlights Section */
+.khidmat-vja-highlights {
+  background-color: #fdf6e3;
+  padding: 40px 20px;
+}
+
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto; /* centers the grid */
+}
+
+.highlight-box {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 25px 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  text-align: center;
+  border: 1px solid #d4af37;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.highlight-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+.highlight-box h2 {
+  font-size: 26px;
+  color: #d4af37;
+  margin-bottom: 8px;
+}
+
+.highlight-box p {
+  margin: 0;
+  font-size: 15px;
+  color: #666;
+}
+
+/* Call to action */
+.khidmat-vja-cta {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #fff;
+  border-top: 2px solid #d4af37;
+}
+
+.khidmat-vja-cta h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.khidmat-vja-cta p {
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
+.khidmat-vja-cta .btn-request {
+  display: inline-block;
+  background-color: #d4af37;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.khidmat-vja-cta .btn-request:hover {
+  background-color: #b8942e;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .khidmat-title {
+    font-size: 22px;
+  }
+  .highlight-box h2 {
+    font-size: 22px;
+  }
+}

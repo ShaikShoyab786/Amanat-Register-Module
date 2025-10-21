@@ -1,0 +1,165 @@
+/* ========== REGISTER PAGE PREMIUM STYLING ========== */
+
+.register-page {
+  background: linear-gradient(to right, #f7f2e9, #eae0c8);
+  min-height: 100vh;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+/* Heading */
+.register-page h2 {
+  background-color: #000;
+  color: #d4af37; /* Gold */
+  padding: 15px 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+.register-page p {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Form */
+.register-page form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* First and Last Name side by side */
+.register-page .name-row {
+  display: flex;
+  gap: 15px;
+}
+
+.register-page .name-row .form-control {
+  flex: 1;
+}
+
+/* Inputs */
+.register-page input,
+.register-page select {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.register-page input:focus,
+.register-page select:focus {
+  border-color: #d4af37;
+  box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+}
+
+/* OTP Box */
+#otpField {
+  background: #fff8e1;
+  border-left: 4px solid #d4af37;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+/* Buttons */
+.register-page .btn-outline-primary {
+  border-color: #d4af37;
+  color: #d4af37;
+}
+
+.register-page .btn-outline-primary:hover {
+  background-color: #d4af37;
+  color: #000;
+}
+
+/* Verify OTP Button */
+#verifyOtpBtn {
+  background-color: #333;
+  color: #fff;
+  border: none;
+}
+#verifyOtpBtn:hover {
+  background-color: #000;
+}
+
+/* Join Amanat Button (Final Register) */
+#finalRegisterBtn {
+  background: linear-gradient(to right, #d4af37, #bfa14d);
+  color: #000;
+  border: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+#finalRegisterBtn:hover {
+  background: linear-gradient(to right, #b8860b, #daa520);
+  color: #fff;
+}
+
+/* Resend link */
+#resendOtpBtn {
+  font-size: 0.9rem;
+  color: #d4af37;
+  text-decoration: underline;
+}
+
+/* OTP Timer */
+#otpTimer {
+  font-weight: bold;
+  color: #b8860b;
+}
+
+/* Error Text */
+#otpError {
+  color: red;
+}
+
+/* Already have an account */
+.register-page .login-link {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.register-page .login-link a {
+  color: #000;
+  text-decoration: underline;
+}
+
+#togglePassword {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 1.2rem;
+  user-select: none;
+}
+
+#email-error {
+  font-size: 0.9rem;
+  color: red;
+  margin-top: -10px;
+  margin-bottom: 15px;
+}
+
+#otpSection .d-flex {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button,
+input,
+select {
+  transition: all 0.3s ease;
+}
+
+
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+  .register-page .name-row {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,38 @@
+<%- include("partials/header") %>
+
+<div class="container py-5">
+  <h2 class="mb-3">Transaction History</h2>
+
+  <% if (!transactions || transactions.length === 0) { %>
+    <p>No transactions yet.</p>
+  <% } else { %>
+    <table class="table table-striped">
+      <thead>
+        <tr>
+          <th>When</th>
+          <th>Type</th>
+          <th class="text-end">Amount (₹)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% transactions.forEach(t => { %>
+          <tr>
+            <td><%= t.at %></td>
+            <td>
+              <% if (t.type === 'deposit') { %>
+                <span class="badge bg-success">Deposit</span>
+              <% } else { %>
+                <span class="badge bg-danger">Withdraw</span>
+              <% } %>
+            </td>
+            <td class="text-end"><%= Number(t.amount).toFixed(2) %></td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  <% } %>
+
+  <a href="/user-dashboard" class="btn btn-outline-secondary btn-sm">Back to Dashboard</a>
+</div>
+
+<%- include("partials/footer") %>

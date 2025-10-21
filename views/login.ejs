@@ -1,0 +1,77 @@
+<%- include("partials/header") %>
+
+<div class="container py-5 login-page">
+  <h2 class="text-center mb-3 text-light bg-dark py-2 rounded">Login to Amanat 🔐</h2>
+
+  <!-- ✅ Flash Messages -->
+  <% if (typeof error_msg !== "undefined" && error_msg) { %>
+  <div class="alert alert-danger alert-dismissible fade show mx-auto" style="max-width: 500px;" role="alert">
+    <%= error_msg %>
+    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+  </div>
+<% } %>
+
+<% if (typeof success_msg !== "undefined" && success_msg) { %>
+  <div class="alert alert-success alert-dismissible fade show mx-auto" style="max-width: 500px;" role="alert">
+    <%= success_msg %>
+    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+  </div>
+<% } %>
+
+
+  <form action="/login" method="POST" class="mx-auto bg-white p-4 rounded shadow-sm" style="max-width: 500px;" id="loginForm" autocomplete="on">
+    
+    <!-- Email -->
+    <div class="mb-3">
+      <label for="email" class="form-label">Email Address</label>
+      <input type="email" name="email" id="email" class="form-control" placeholder="Enter your email" required />
+    </div>
+
+    <!-- Password -->
+    <div class="mb-3">
+      <label for="password" class="form-label">Password</label>
+      <input type="password" name="password" id="password" class="form-control" placeholder="Enter your password" required />
+    </div>
+
+    <!-- Remember me + Forgot Password -->
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <div class="form-check">
+        <input type="checkbox" class="form-check-input" id="rememberMe" name="rememberMe" />
+        <label class="form-check-label" for="rememberMe">Remember me</label>
+      </div>
+      <div>
+        <a href="/forgot-password" class="text-decoration-none">Forgot Password?</a>
+      </div>
+    </div>
+
+    <!-- reCAPTCHA notice -->
+    <p class="text-muted small">
+      This site is protected by reCAPTCHA and the Google 
+      <a href="/docs/privacy_policy.txt" target="_blank">Privacy Policy</a> and 
+      <a href="/docs/user_agreement.txt" target="_blank">Terms of Service</a> apply.
+    </p>
+
+    <!-- Login Button -->
+    <div class="d-grid mb-3">
+      <button type="submit" class="btn btn-warning text-dark fw-bold">Login</button>
+    </div>
+
+    <!-- Don't have an account? -->
+    <p class="text-center text-muted">
+      Don’t have an account? <a href="/register" class="text-decoration-none">Register</a>
+    </p>
+
+        <!-- App download buttons (dummy links for now) -->
+<div class="text-center mt-3">
+  <p class="text-muted mb-1">Download the Amanat mobile app:</p>
+  <a href="#" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" style="height: 45px; margin-right: 10px;">
+  </a>
+  <a href="#" target="_blank">
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" style="height: 45px;">
+  </a>
+</div>
+  </form>
+</div>
+
+<%- include("partials/footer") %>

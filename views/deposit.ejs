@@ -1,0 +1,28 @@
+<%- include("partials/header") %>
+
+<div class="container py-5 deposit-page">
+  <h2>Deposit Money</h2>
+  <!-- ✅ Flash Messages -->
+  <% if (typeof error_msg !== "undefined" && error_msg) { %>
+  <div class="alert alert-danger alert-dismissible fade show mx-auto" style="max-width: 500px;" role="alert">
+    <%= error_msg %>
+    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+  </div>
+<% } %>
+
+<% if (typeof success_msg !== "undefined" && success_msg) { %>
+  <div class="alert alert-success alert-dismissible fade show mx-auto" style="max-width: 500px;" role="alert">
+    <%= success_msg %>
+    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+  </div>
+<% } %>
+
+  
+  <form action="/deposit" method="POST">
+    <label for="amount">Amount (₹)</label>
+    <input type="number" name="amount" id="amount" placeholder="Enter amount" required>
+    <button type="submit">Deposit</button>
+  </form>
+</div>
+
+<%- include("partials/footer") %>

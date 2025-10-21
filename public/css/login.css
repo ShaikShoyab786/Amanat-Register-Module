@@ -1,0 +1,103 @@
+/* ========== LOGIN PAGE PREMIUM STYLING ========== */
+
+.login-page {
+  background: linear-gradient(to right, #f0f0f0, #dcdcdc);
+  min-height: 100vh;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+/* Heading */
+.login-page h2 {
+  background-color: #000;
+  color: #d4af37; /* Gold */
+  padding: 15px 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+.login-page p {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Form */
+.login-page form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Inputs */
+.login-page input {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.login-page input:focus {
+  border-color: #d4af37;
+  box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+}
+
+/* Remember Me Checkbox */
+.login-page .form-check-label {
+  color: #333;
+  font-weight: 500;
+}
+
+.login-page .form-check-input:checked {
+  background-color: #d4af37;
+  border-color: #d4af37;
+}
+
+/* Buttons */
+.login-page .btn-login {
+  background: linear-gradient(to right, #d4af37, #bfa14d);
+  color: #000;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border: none;
+}
+
+.login-page .btn-login:hover {
+  background: linear-gradient(to right, #b8860b, #daa520);
+  color: #fff;
+}
+
+/* Forgot Password */
+.login-page .forgot-link {
+  display: block;
+  text-align: right;
+  font-size: 0.9rem;
+  color: #d4af37;
+  text-decoration: underline;
+}
+
+/* Create Account */
+.login-page .register-link {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.login-page .register-link a {
+  color: #000;
+  text-decoration: underline;
+}
+
+/* Error Message */
+.login-page .error-message {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+  .login-page form {
+    padding: 20px;
+  }
+}

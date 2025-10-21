@@ -1,0 +1,135 @@
+<!-- views/user_dashboard.ejs -->
+<%- include("partials/header") %>
+
+<!-- Carousel Section -->
+<section class="dashboard-carousel">
+  <div class="carousel-container" id="carousel">
+    <!-- Slide 1 -->
+      <h4>👋 Welcome <%= user.name %>,</h4>
+      <p>Your money is a <strong>Amanat</strong> with us.</p>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="carousel-slide">
+      <h4>🏦 Open Your Account</h4>
+      <p>Visit your nearest Islamic society to open an account.</p>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="carousel-slide">
+      <h4>📈 Start Daily Deposits</h4>
+      <p>Deposit daily and earn halal profit without riba.</p>
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="carousel-slide">
+      <h4>🔐 Safe & Easy Withdrawals</h4>
+      <p>Withdraw anytime from your nearest branch with full transparency.</p>
+    </div>
+  </div>
+
+  <!-- Carousel Navigation -->
+  <div class="carousel-nav">
+    <button id="prevBtn">←</button>
+    <button id="nextBtn">→</button>
+  </div>
+
+  <!-- Dots Indicator -->
+  <div class="carousel-dots" id="carouselDots"></div>
+</section>
+<!-- Open Society Account Section -->
+<section class="dashboard-society-cta py-5">
+  <div class="container text-center">
+    <h3 class="society-cta-title">Open Your Society Account</h3>
+    <p class="society-cta-subtitle">
+      Select your nearest branch to start the application process.
+    </p>
+    
+    <!-- CTA Button -->
+    <button id="openSocietyBtn" class="btn-society-cta">
+      Open Your Society Account
+    </button>
+
+    <!-- Nearby Branches List (Hidden initially) -->
+    <div id="branchListContainer" class="branch-list-container d-none">
+      <h5>Select a Branch</h5>
+      <ul class="branch-list">
+        <li class="branch-item" data-branch="Vijayawada Sanathnagar">Vijayawada Sanathnagar</li>
+        <li class="branch-item" data-branch="Mangalagiri One Town">Mangalagiri One Town</li>
+        <li class="branch-item" data-branch="Guntur Two Town">Guntur Two Town</li>
+        <!-- Add more branches here -->
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Optional JS to toggle branch list -->
+<script>
+  const openBtn = document.getElementById("openSocietyBtn");
+  const branchContainer = document.getElementById("branchListContainer");
+
+  // Toggle branch list on button click
+  openBtn.addEventListener("click", () => {
+    branchContainer.classList.toggle("d-none");
+  });
+
+  // Redirect on branch click
+  const branchItems = document.querySelectorAll(".branch-item");
+
+  branchItems.forEach(item => {
+    item.addEventListener("click", () => {
+      const branchName = item.getAttribute("data-branch");
+
+      if (branchName.includes("Vijayawada")) {
+        window.location.href = "/khidmat-vja";
+      } else if (branchName.includes("Mangalagiri")) {
+        window.location.href = "/khidmat-mgl";
+      } else if (branchName.includes("Guntur")) {
+        window.location.href = "/khidmat-gnr";
+      }
+    });
+  });
+</script>
+
+
+
+<section class="dashboard-actions">
+  <% if (typeof error_msg !== "undefined" && error_msg) { %>
+<div class="alert alert-danger alert-dismissible fade show mx-auto" style="max-width: 500px;" role="alert">
+  <%= error_msg %>
+  <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+</div>
+<% } %>
+
+<% if (typeof success_msg !== "undefined" && success_msg) { %>
+<div class="alert alert-success alert-dismissible fade show mx-auto" style="max-width: 500px;" role="alert">
+  <%= success_msg %>
+  <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+</div>
+<% } %>
+
+  <div class="action-grid">
+  <a href="/deposit" class="action-tile">
+    <img src="/icons/deposit.png" alt="Deposit">
+    <span>Deposit</span>
+  </a>
+  <a href="/withdraw" class="action-tile">
+    <img src="/icons/withdraw.png" alt="Withdraw">
+    <span>Withdraw</span>
+  </a>
+  <a href="/balance" class="action-tile">
+    <img src="/icons/balance.png" alt="Balance">
+    <span>Check Balance</span>
+  </a>
+  <a href="/history" class="action-tile">
+    <img src="/icons/history.png" alt="History">
+    <span>History</span>
+  </a>
+</div>
+
+
+</section>
+
+
+
+<%- include("partials/footer") %>

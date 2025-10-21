@@ -1,0 +1,97 @@
+/* =======================
+   Open Society Account Section
+======================= */
+.dashboard-society-cta {
+  background: #fff8e1; /* Soft gold-ish background */
+  padding: 40px 20px;
+  border-radius: 12px;
+  margin: 30px 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.society-cta-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #b8860b; /* Dark gold */
+  margin-bottom: 10px;
+}
+
+.society-cta-subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.btn-society-cta {
+  background: linear-gradient(135deg, #d4af37, #b8860b);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-society-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(212, 175, 55, 0.5);
+}
+
+/* Branch List Container */
+.branch-list-container {
+  margin-top: 25px;
+  background: #fff3cf;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+}
+
+.branch-list-container h5 {
+  font-weight: 600;
+  color: #b8860b;
+  margin-bottom: 15px;
+}
+
+.branch-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.branch-item {
+  background: #fff8e1;
+  padding: 12px 15px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 1px solid #d4af37;
+}
+
+.branch-item:hover {
+  background: #d4af37;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .society-cta-title {
+    font-size: 1.5rem;
+  }
+
+  .society-cta-subtitle {
+    font-size: 1rem;
+  }
+
+  .btn-society-cta {
+    padding: 10px 20px;
+  }
+}
